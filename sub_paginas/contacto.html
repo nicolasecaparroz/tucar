@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contacto - TuCar</title>
+  <link rel="stylesheet" href="../CSS/style.css" />
+</head>
+<body>
+
+  <section id="contacto" style="max-width: 700px; margin: 40px auto; background-color: #fafafa; border-radius: 10px; box-shadow: 0 0 12px rgba(0,0,0,0.12); padding: 30px 25px; font-family: Arial, sans-serif; color: #333;">
+    <h2 style="text-align: center; margin-bottom: 25px;">Contacto</h2>
+
+    <p style="text-align: center; font-size: 1.1rem; margin-bottom: 30px;">
+      Si te interesó cualquier coche podés encontrarnos en nuestro concesionario. ¡Estamos para ayudarte!
+    </p>
+
+    <div style="text-align: center; margin-bottom: 30px;">
+      <img src="../imagenes/concesionario.jpg" alt="Vista del concesionario" style="max-width: 100%; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.15);" />
+    </div>
+
+    <form id="formContacto" action="#" method="POST" style="max-width: 600px; margin: 0 auto;">
+      <label for="nombre" style="font-weight: 600;">Nombre</label><br />
+      <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required /><br /><br />
+
+      <label for="email" style="font-weight: 600;">Email</label><br />
+      <input type="email" id="email" name="email" placeholder="Tu email" required /><br /><br />
+
+      <label for="telefono" style="font-weight: 600;">Teléfono</label><br />
+      <input type="tel" id="telefono" name="telefono" placeholder="Tu teléfono" /><br /><br />
+
+      <label for="mensaje" style="font-weight: 600;">Mensaje</label><br />
+      <textarea id="mensaje" name="mensaje" placeholder="Escribe tu mensaje aquí..." rows="5" required></textarea><br /><br />
+
+      <button type="submit" style="background-color: #007BFF; color: white; padding: 12px 28px; border: none; border-radius: 5px; cursor: pointer; font-weight: 700; font-size: 1.1rem; width: 150px; display: block; margin: 0 auto 15px auto;">Enviar</button>
+
+      <button type="button" onclick="window.location.href='../index.html'" 
+        style="background-color: #6c757d; color: white; padding: 12px 28px; border: none; border-radius: 5px; cursor: pointer; font-weight: 700; font-size: 1.1rem; width: 150px; display: block; margin: 0 auto;">
+        Volver al inicio
+      </button>
+    </form>
+  </section>
+
+</body>
+</html>

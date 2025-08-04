@@ -1,0 +1,211 @@
+/* Contenedor nav centrado y con fondo negro */
+nav {
+  display: flex;
+  justify-content: center; /* centra el menú horizontalmente */
+  padding: 1rem 0;
+  background-color: #000; /* fondo negro */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.8); /* sombra más oscura */
+  border-radius: 8px;
+  margin-bottom: 2rem; /* espacio abajo del nav */
+}
+
+/* Lista horizontal sin puntos y con gap */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem; /* espacio más generoso */
+  padding: 0;
+  margin: 0;
+}
+
+/* Links como botones */
+nav ul li a {
+  display: inline-block;
+  padding: 0.7rem 1.8rem;
+  background: linear-gradient(135deg, #0066ff, #3399ff);
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: 700;
+  font-size: 1rem;
+  box-shadow: 0 4px 8px rgba(51,153,255,0.4);
+  transition: 
+    background 0.3s ease,
+    transform 0.2s ease,
+    box-shadow 0.3s ease;
+}
+
+/* Hover y focus: brillo y efecto "crecer" */
+nav ul li a:hover,
+nav ul li a:focus {
+  background: linear-gradient(135deg, #004ccc, #1a75ff);
+  box-shadow: 0 6px 12px rgba(26,117,255,0.6);
+  transform: scale(1.05);
+  outline: none;
+  color: #fff;
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #000; /* negro para que combine con nav */
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 2rem;
+  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.8);
+  font-size: 0.9rem;
+  z-index: 1000;
+  box-sizing: border-box;
+}
+
+footer p {
+  margin: 0;
+}
+
+.social-icons-footer {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-icons-footer a {
+  color: white;
+  font-size: 1.3rem;
+  transition: color 0.3s ease;
+}
+
+.social-icons-footer a:hover,
+.social-icons-footer a:focus {
+  color: #3399ff; /* color azul para hover/focus */
+  outline: none;
+}
+
+.galeria-coches .fila {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columnas iguales */
+  gap: 1.5rem; /* espacio entre columnas y filas */
+  max-width: 900px; /* ancho máximo opcional */
+  margin: 0 auto; /* centrar horizontalmente */
+}
+
+.card-coche {
+  background-color: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* Imagen con tamaño fijo y recortando si hace falta */
+.car-image {
+  width: 100%;
+  max-width: 400px; /* ancho máximo */
+  height: 200px; /* altura fija */
+  object-fit: cover; /* recorta y mantiene proporción */
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+body {
+  background-color: #000;
+  color: #eee;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 40px 20px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+#contacto {
+  max-width: 700px;
+  background-color: #1a1a1a;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+  padding: 30px 25px;
+}
+
+#contacto h2,
+#contacto p {
+  text-align: center;
+  color: #eee;
+}
+
+.imagen-concesionario img {
+  max-width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(255, 255, 255, 0.1);
+  margin-bottom: 30px;
+}
+
+#formContacto label {
+  font-weight: 600;
+  color: #ddd;
+}
+
+#formContacto input,
+#formContacto textarea {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 6px;
+  margin-bottom: 20px;
+  background-color: #333;
+  color: #eee;
+  font-size: 1rem;
+}
+
+#formContacto input::placeholder,
+#formContacto textarea::placeholder {
+  color: #bbb;
+}
+
+.btn-enviar {
+  background-color: #007bff;
+  color: white;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 1.1rem;
+  width: 150px;
+  display: block;
+  margin: 0 auto 15px auto;
+  transition: background-color 0.3s ease;
+}
+
+.btn-enviar:hover,
+.btn-enviar:focus {
+  background-color: #0056b3;
+  outline: none;
+}
+
+.btn-volver {
+  background-color: #6c757d;
+  color: white;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 1.1rem;
+  width: 150px;
+  display: block;
+  margin: 0 auto;
+  transition: background-color 0.3s ease;
+}
+
+.btn-volver:hover,
+.btn-volver:focus {
+  background-color: #5a6268;
+  outline: none;
+}
